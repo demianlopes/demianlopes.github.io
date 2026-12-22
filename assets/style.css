@@ -72,7 +72,7 @@ a{color:inherit}
 .nav ul a[aria-current="true"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--signal)}
 .nav .cta{background:var(--ink);color:var(--paper)!important}
 .nav .cta:hover{background:var(--signal)!important;color:var(--signal-ink)!important}
-@media (max-width:640px){ .nav .hide-sm{display:none} .nav ul a{padding:10px var(--s2)} .nav .cta{padding:10px var(--s3)} }
+@media (max-width:760px){ .nav .hide-sm{display:none} .nav ul a{padding:10px var(--s2)} .nav .cta{padding:10px var(--s3)} }
 @media (max-width:420px){ .nav .hide-xs{display:none} }
 
 /* ============ HERO ============ */
@@ -160,6 +160,22 @@ a{color:inherit}
   .proof{grid-template-columns:1fr 1fr}
 }
 @media (max-width:480px){ .proof{grid-template-columns:1fr} }
+
+/* ============ TOOLKIT DEMO ============ */
+.toolkit{border-top:1px solid var(--ink);padding-top:var(--s7);row-gap:var(--s6);align-items:start}
+.shot{position:relative;grid-column:1/span 7;display:block;border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;background:var(--sheet);
+  transition:opacity var(--med) var(--ease),transform var(--med) var(--ease),border-color var(--fast) var(--ease)}
+.shot:hover{border-color:var(--signal)}
+.shot img{display:block;width:100%;height:auto}
+.toolkit-body{grid-column:8/-1;display:grid;gap:var(--s5)}
+.toolkit .lead{color:var(--ink-2)}
+.toolkit ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.toolkit li{padding:var(--s4) 0;border-bottom:1px solid var(--rule)}
+.toolkit h3{font-size:var(--t-md);line-height:1.3;margin-bottom:var(--s1)}
+.toolkit li p{font-size:var(--t-sm);color:var(--ink-2)}
+.toolkit .actions{display:flex;flex-wrap:wrap;gap:var(--s3)}
+.toolkit .note{font-size:var(--t-sm);color:var(--ink-3)}
+@media (max-width:840px){ .toolkit{padding-top:var(--s6)} .shot,.toolkit-body{grid-column:1/-1} }
 
 /* ============ EXPERIENCE ============ */
 .timeline{border-top:1px solid var(--ink);list-style:none;margin:0;padding:0}

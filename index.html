@@ -20,7 +20,7 @@
 <meta name="referrer" content="no-referrer">
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <script data-goatcounter="https://demianlopes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<link rel="stylesheet" href="assets/style.css?v=202610281755">
+<link rel="stylesheet" href="assets/style.css?v=202612211700">
 </head>
 <body class="no-js">
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,7 @@
     <nav aria-label="Primary">
       <ul>
         <li><a href="#work">Work</a></li>
+        <li class="hide-sm"><a href="#toolkit">Demo</a></li>
         <li class="hide-xs"><a href="#speaking">Speaking</a></li>
         <li class="hide-sm"><a href="#experience">Experience</a></li>
         <li class="hide-sm"><a href="#leadership">Leadership</a></li>
@@ -149,6 +150,36 @@
           </div>
         </div>
       </article>
+    </div>
+  </section>
+
+  <!-- TOOLKIT DEMO -->
+  <section class="section" id="toolkit" aria-labelledby="tk-title">
+    <div class="wrap">
+      <div class="grid sec-head">
+        <span class="label accent">Live demo</span>
+        <h2 id="tk-title">AI governance you can click through.</h2>
+        <p>The AI Governance Toolkit is an open-source GRC app I built around ISO/IEC 42001 and SOC 2.</p>
+      </div>
+      <div class="grid toolkit">
+        <a class="shot reveal" href="https://aigov-demo.demianlopes.ca" target="_blank" rel="noopener noreferrer" data-goatcounter-click="click-grc-demo-image" data-goatcounter-title="GRC demo (screenshot)">
+          <img src="assets/ai-governance-toolkit.webp" width="1140" height="900" loading="lazy" decoding="async" alt="Policy gap analysis in the AI Governance Toolkit: 78 requirements, open and critical gaps, and a searchable list of controls">
+          <span class="vh"> Open the live demo (opens in a new tab)</span>
+        </a>
+        <div class="toolkit-body reveal">
+          <p class="lead">Many teams start AI governance in spreadsheets, where a task can end up with two owners or none, and policy gaps stay buried. I built a tool that puts the rules in the workflow.</p>
+          <ul>
+            <li><h3>Clear ownership</h3><p>A RACI matrix for 18 AI lifecycle tasks that flags any task without exactly one accountable owner.</p></li>
+            <li><h3>Policy gap analysis</h3><p>Checks a policy against 78 ISO/IEC 42001 and SOC 2 requirements, mapped to each other.</p></li>
+            <li><h3>A backlog you can act on</h3><p>Open gaps become a remediation list ordered by severity, each with an action and an owner.</p></li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://aigov-demo.demianlopes.ca" target="_blank" rel="noopener noreferrer" data-goatcounter-click="click-grc-demo" data-goatcounter-title="GRC demo (button)">Try the live demo <span class="arr" aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a>
+            <a class="btn ghost" href="https://github.com/dlopes927/ai-governance-toolkit" target="_blank" rel="noopener noreferrer" data-goatcounter-click="click-grc-source" data-goatcounter-title="GRC source code">View the code<span class="vh"> (opens in a new tab)</span></a>
+          </div>
+          <p class="note">No sign-in needed. The demo is read-only and uses fictional data.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -334,7 +365,7 @@
   <div class="wrap">
     <span>© 2026 Demian Lopes · British Columbia, Canada</span>
     <nav aria-label="Footer">
-      <a href="#work">Case studies</a><a href="#speaking">Speaking</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a href="#work">Case studies</a><a href="#toolkit">Live demo</a><a href="#speaking">Speaking</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </footer>
